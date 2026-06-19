@@ -8,7 +8,7 @@
 foundry-local-sdk>=1.1.0,<2
 
 # OpenAI-compatible client (points at local Foundry endpoint — no key required)
-openai>=2.38.0
+openai>=2.43.0
 
 # ── Audio capture ─────────────────────────────────────────────────────────────
 sounddevice>=0.5.5                # cross-platform microphone I/O
