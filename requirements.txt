@@ -13,7 +13,7 @@ openai>=2.38.0
 # ── Audio capture ─────────────────────────────────────────────────────────────
 sounddevice>=0.5.5                # cross-platform microphone I/O
 numpy>=2.4.6                     # audio array processing
-scipy>=1.17.1                     # WAV file writing (scipy.io.wavfile)
+scipy>=1.18.0                     # WAV file writing (scipy.io.wavfile)
 
 # ── Text-to-speech ────────────────────────────────────────────────────────────
 pyttsx3>=2.99                     # offline TTS — Windows (SAPI5), macOS (NSSpeech), Linux (espeak)
