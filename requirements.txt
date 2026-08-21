@@ -11,7 +11,7 @@ foundry-local-sdk>=1.1.0,<2
 openai>=2.38.0
 
 # ── Audio capture ─────────────────────────────────────────────────────────────
-sounddevice>=0.5.5                # cross-platform microphone I/O
+sounddevice>=0.5.6                # cross-platform microphone I/O
 numpy>=2.4.6                     # audio array processing
 scipy>=1.17.1                     # WAV file writing (scipy.io.wavfile)
 
